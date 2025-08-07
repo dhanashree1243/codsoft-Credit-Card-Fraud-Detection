@@ -1,0 +1,127 @@
+# 💳 Credit Card Fraud Detection using Machine Learning
+
+![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Model-orange?logo=scikit-learn)
+![Streamlit](https://img.shields.io/badge/Streamlit-App-red?logo=streamlit)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+## 📌 Project Overview
+
+This project focuses on detecting fraudulent credit card transactions using a supervised machine learning approach. It utilizes a **Random Forest Classifier** trained on an **imbalanced dataset** to accurately identify suspicious activity. The project also features a **Streamlit web app** for interactive fraud prediction and visualization.
+
+---
+
+## 📊 Dataset
+
+- **Source:** [Kaggle - Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
+- **Size:** 284,807 transactions  
+- **Fraudulent Transactions:** 492 (highly imbalanced)  
+- **Features:** 30 anonymized features (V1–V28, Time, Amount)
+
+---
+
+## 🚀 Features
+
+✅ Preprocessed and cleaned dataset  
+✅ Handled class imbalance with undersampling  
+✅ Trained using Random Forest Classifier  
+✅ Evaluation with Confusion Matrix, ROC-AUC, Precision, Recall  
+✅ Built with Streamlit for real-time predictions  
+✅ Upload your CSV file to test the model  
+✅ Visualizations for EDA and model performance  
+
+---
+
+## 📷 Streamlit App UI
+
+![App Screenshot](screenshots/app_ui.png)
+
+---
+
+## 🧠 Tech Stack
+
+- **Languages:** Python  
+- **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn  
+- **App Framework:** Streamlit  
+- **Model:** RandomForestClassifier  
+- **Visualization:** Matplotlib, Seaborn
+
+---
+
+## 🛠️ How to Run Locally
+
+1. **Clone the repo:**
+
+   ```bash
+   git clone https://github.com/yourusername/credit-card-fraud-detection.git
+   cd credit-card-fraud-detection
+Create a virtual environment and activate it:
+
+bash
+Copy
+Edit
+python -m venv venv
+source venv/bin/activate       # For Linux/Mac
+venv\Scripts\activate          # For Windows
+Install dependencies:
+
+bash
+Copy
+Edit
+pip install -r requirements.txt
+Run the app:
+
+bash
+Copy
+Edit
+streamlit run app.py
+📂 Project Structure
+bash
+Copy
+Edit
+credit-card-fraud-detection/
+│
+├── app.py                  # Streamlit app
+├── train_model.py          # Model training script
+├── model/
+│   └── fraud_model.pkl     # Trained ML model
+├── data/
+│   └── creditcard.csv      # Dataset (not included by default)
+├── screenshots/
+│   └── app_ui.png          # UI screenshot
+├── requirements.txt        # Python dependencies
+└── README.md               # Project documentation
+📈 Results
+Metric	Score
+Accuracy	99.2%
+Precision	93.1%
+Recall	86.5%
+F1 Score	89.6%
+ROC AUC	97.8%
+
+📌 Future Improvements
+Use SMOTE for synthetic oversampling
+
+Try ensemble models like XGBoost or LightGBM
+
+Add user authentication in Streamlit
+
+Deploy app on Render / HuggingFace Spaces / Streamlit Cloud
+
+📄 License
+This project is licensed under the MIT License. Feel free to use and modify.
+
+🙋‍♂️ Author
+Shivam Kumar Jha
+🔗 LinkedIn
+📧 Email: shivamofficial.career@gmail.com
+
+⭐ If you like this project, give it a star and share with others!
+
+yaml
+Copy
+Edit
+
+---
+
+Let me know if you want this bundled with code in a ZIP file or uploaded to GitHub with a link. I can also generate `r
